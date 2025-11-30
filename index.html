@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+	<meta charset="utf-8">
+	<title>Trang web đầu tiên</title>
+
+	<style>
+		body {
+			background-color: #99ffff;
+			font-family: Arial, "Helvetica Neue", Helvetica, san-serif;
+		}
+
+		h1 {
+			color: red;
+			font-size: 40px;
+			text-align: center;
+		}
+
+		p {
+			color: #008000;
+			font-size: 18px;
+			font-style: italic;
+			text-align: center;
+		}
+
+		button {
+			padding: 10px 20px;
+			font-size: 16px;
+			border-radius: 6px;
+			cursor: pointer;
+			display: block;
+			margin: 10px auto;
+		}
+
+		.container {
+			background: white;
+			padding: 20px;
+			border-radius: 10px;
+			max-width: 600px;
+			margin: 20px auto;
+			text-align: center;
+		}
+
+		.intro {
+			display: flex;
+			gap: 20px;
+			margin-top: 20px;
+		}
+
+		.intro-left, .intro-right {
+			flex: 1;
+		}
+
+		.menu {
+			background: #ffffff;
+			padding: 12px 0;
+			text-align: center;
+			border-bottom: 1px solid #ccc;
+			
+			position: sticky;
+			top: 0;
+			z-index: 1000;
+		}
+
+		.menu a {
+			margin: 0 20px; 		
+			font-size: 18px;
+			color: #333;
+			text-decoration: none;
+			padding: 8px 15px;
+			border-radius: 6px;
+			transition: 0.3s;
+		}
+
+		.menu a:hover {
+			background: #e6f0ff;
+			color: blue;
+		}
+
+		.menu a.active {
+			background: #0056ff;
+			color: white;
+		}
+		
+		img {
+			max-width: 100%;
+			height: auto;
+		}
+
+		@media (max-width: 600px) {
+			.intro {
+				flex-direction: column;
+				text-align: center;
+			}
+			
+			.intro-left, .intro-right {
+				flex: none;
+				width: 100%;
+			}
+
+			.menu a {
+				margin: 0 10px;
+				font-size: 16px;
+			}
+
+			h1 {
+				font-size:28px;
+			}
+		}
+	</style>
+
+</head>
+<body>
+	<div class="menu">
+		<a href="#" class="active">Trang chủ</a>
+		<a href="#">Giới thiệu</a>
+		<a href="#">Liên hệ</a>
+	</div>
+
+	<div class="container">
+		<h1>Chào mừng đến với website của tôi!</h1>
+		<p>Tôi tên là Liyoung và tôi đang học lập trình web.</p>
+		<img src="https://s3.amazonaws.com/thumbnails.thecrimson.com/photos/2021/04/05/210224_1349693.jpg.1500x952_q95_crop-smart_upscale.jpg" width="300">
+		<button>Liên hệ tôi.</button>
+		<h2>Giới thiệu</h2>
+		<p>Tôi thích lập trình.</p>
+
+
+		<div class="intro">
+			<div class="intro-left">
+				<img src="https://s3.amazonaws.com/thumbnails.thecrimson.com/photos/2021/04/05/210224_1349693.jpg.1500x952_q95_crop-smart_upscale.jpg" width="300">
+			</div>
+
+			<div class="intro-right">
+				<h3>Giới thiệu thêm</h3>
+				<p>Mình đang học lập trình và automation để phát triển kĩ năng.</p>
+			</div>
+		</div>
+	</div>
+</body>
+</html>
